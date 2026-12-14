@@ -39,7 +39,7 @@
 
 ```bash
 # 1. Clone
-$ git clone https://github.com/satyam-code45/blitz.git
+$ git clone https://github.com/satyam45-dev/blitz.git
 $ cd blitz
 
 # 2. Install dependencies
@@ -101,7 +101,7 @@ npm commit
 npm push --set-upstream origin feat/your-feature
 ```
 
-Then open a [PR](https://github.com/satyam-code45/blitz/pulls)
+Then open a [PR](https://github.com/satyam45-dev/blitz/pulls)
 
 ---
 
@@ -119,8 +119,8 @@ This project is ready to deploy with [Vercel](https://vercel.com/):
 
 ## 👤 Author
 
-Built with ❤️ by [Satyam](https://github.com/satyam-code45)
-[![GitHub Followers](https://img.shields.io/github/followers/satyam-code45?label=Follow%20Me\&style=social)](https://github.com/satyam-code45)
+Built with ❤️ by [Satyam](https://github.com/satyam45-dev)
+[![GitHub Followers](https://img.shields.io/github/followers/satyam45-dev?label=Follow%20Me\&style=social)](https://github.com/satyam45-dev)
 
 ---
 
